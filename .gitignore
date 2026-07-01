@@ -1,0 +1,16 @@
+node_modules/
+dist/
+
+.env
+.env.*
+!.env.example
+
+*.sqlite
+*.sqlite-*
+dev-server*.log
+.dev-server.pid
+
+coverage/
+.vite/
+.vitest/
+npm-debug.log*
